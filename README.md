@@ -24,5 +24,5 @@ npm run dev
 
 ## 🌐 Live Demo
 
-https://portfolio-sage-nine-3nthvpharo.vercel.app/
+https://harshit-portfolio-pink.vercel.app/
 
