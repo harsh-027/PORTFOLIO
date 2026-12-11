@@ -52,13 +52,14 @@ export const WorkProcess: React.FC = () => {
         </div>
 
         {/* Process Cards Stack */}
-        <div className="w-full flex flex-col gap-5">
+        <div className="relative w-full flex flex-col gap-5">
           {steps.map((step, idx) => {
             const Icon = step.icon;
             return (
               <div
                 key={idx}
-                className="p-6 sm:p-10 rounded-2xl bg-[#141414] border border-white/10 card-inset-glow flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 group hover:border-white/20 transition-colors"
+                style={{ zIndex: idx + 1 }}
+                className="sticky top-24 p-6 sm:p-10 rounded-2xl bg-[#141414] border border-white/10 card-inset-glow flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 group hover:border-white/20 transition-colors"
               >
                 {/* Left Text Block */}
                 <div className="flex-1 space-y-2">

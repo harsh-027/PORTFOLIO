@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { SectionFrame } from '../ui/SectionFrame';
 import { ArrowUpRight } from 'lucide-react';
+import iktisImg from '../../assets/images/IKTIS.png';
 import skillflowImg from '../../assets/images/skillflow.png';
 import currentxImg from '../../assets/images/currentx_project_1784958705222.jpg';
 
@@ -16,12 +17,20 @@ interface Project {
 
 const projects: Project[] = [
   {
+    id: 'iktis',
+    category: 'Rent Management & Property Listing',
+    title: 'IKTIS',
+    date: 'Nov2026',
+    image: iktisImg,
+    link: 'https://iktis.vercel.app/',
+  },
+  {
     id: 'skillflow',
     category: 'Full Stack & AI Platform',
-    title: 'SkillFlow – AI-Powered Career Guidance',
+    title: 'SkillFlow - Skill Exchange & Career Guidance',
     date: 'Jan 2026',
     image: skillflowImg,
-    link: 'https://skillflow-live.vercel.app',
+    link: 'https://skillflow-lime.vercel.app/',
   },
   {
     id: 'currentx',
@@ -53,30 +62,33 @@ export const SelectedWork: React.FC = () => {
         </div>
 
         {/* Work Cards Stack */}
-        <div className="w-full flex flex-col gap-8 md:gap-12">
-          {projects.map((project) => (
+        <div className="relative w-full flex flex-col gap-8 md:gap-12">
+          {projects.map((project, index) => (
             <motion.a
               key={project.id}
               href={project.link}
+              style={{ zIndex: index + 1 }}
               whileHover="hover"
               initial="rest"
               animate="rest"
-              className="group relative w-full h-[380px] sm:h-[460px] md:h-[500px] rounded-3xl overflow-hidden border border-white/10 bg-neutral-900 block card-inset-glow cursor-pointer"
+              className="group sticky top-24 w-full h-[calc(100vh-8rem)] min-h-[380px] rounded-3xl overflow-hidden border border-white/10 bg-neutral-900 block card-inset-glow cursor-pointer"
             >
               {/* Background Art Image */}
-              <motion.img
-                src={project.image}
-                alt={project.title}
-                loading="lazy"
-                decoding="async"
-                referrerPolicy="no-referrer"
-                variants={{
-                  rest: { scale: 1 },
-                  hover: { scale: 1.04 },
-                }}
-                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                className="w-full h-full object-cover object-center"
-              />
+              {project.image && (
+                <motion.img
+                  src={project.image}
+                  alt={project.title}
+                  loading="lazy"
+                  decoding="async"
+                  referrerPolicy="no-referrer"
+                  variants={{
+                    rest: { scale: 1 },
+                    hover: { scale: 1.04 },
+                  }}
+                  transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                  className="w-full h-full object-cover object-center"
+                />
+              )}
 
               {/* Dark Vignette Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />

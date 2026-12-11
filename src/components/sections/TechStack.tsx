@@ -64,13 +64,14 @@ export const TechStack: React.FC = () => {
         </div>
 
         {/* Tool Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 w-full">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 w-full items-start">
           {tools.map((tool, idx) => {
             const Icon = tool.icon;
             return (
               <div
                 key={idx}
-                className="p-6 sm:p-8 rounded-3xl bg-[#141414] border border-white/10 card-inset-glow flex flex-col items-center text-center justify-between min-h-[280px] group hover:border-white/20 transition-colors"
+                style={{ zIndex: idx + 1 }}
+                className="sticky top-24 p-6 sm:p-8 rounded-3xl bg-[#141414] border border-white/10 card-inset-glow flex flex-col items-center text-center justify-between min-h-[280px] group hover:border-white/20 transition-colors"
               >
                 <span className="font-mono-plex text-xs text-white/50 uppercase tracking-wider">
                   {tool.category}

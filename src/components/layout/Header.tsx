@@ -18,7 +18,7 @@ export const Header: React.FC = () => {
 
   return (
     <header className="sticky top-0 w-full border-b border-white/10 bg-black/85 backdrop-blur-xl z-50">
-      <div className="mx-auto max-w-[850px] w-full border-x border-white/10 px-4 sm:px-8 md:px-12 py-5 md:py-7 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div className="mx-auto max-w-[1000px] w-full border-x border-white/10 px-4 sm:px-8 md:px-12 py-5 md:py-7 flex flex-col md:flex-row items-center justify-between gap-4">
         
         {/* Mobile Header Top Row */}
         <div className="w-full md:w-auto flex items-center justify-between md:justify-start">

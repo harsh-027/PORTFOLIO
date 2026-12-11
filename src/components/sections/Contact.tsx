@@ -97,7 +97,7 @@ export const Contact: React.FC = () => {
                     type="tel"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="+91 9044726301"
+                    placeholder="+91 123 456 7890"
                     className="w-full h-12 bg-transparent border-b border-white/20 focus:border-[#8A0D2E] text-white font-rajdhani text-base px-1 focus:outline-none transition-colors placeholder:text-white/30"
                   />
                 </div>

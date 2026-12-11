@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import Lenis from 'lenis';
 import { AnimatedGradient } from './components/effects/AnimatedGradient';
 import { CustomCursor } from './components/effects/CustomCursor';
 import { Header } from './components/layout/Header';
@@ -19,8 +20,19 @@ import { Contact } from './components/sections/Contact';
 import { Footer } from './components/layout/Footer';
 
 export default function App() {
+  useEffect(() => {
+    const lenis = new Lenis({
+      autoRaf: true,
+      lerp: 0.08,
+      smoothWheel: true,
+      wheelMultiplier: 0.85,
+    });
+
+    return () => lenis.destroy();
+  }, []);
+
   return (
-    <div className="relative min-h-screen bg-black text-white selection:bg-[#6D001A] selection:text-white font-rajdhani overflow-x-hidden">
+    <div className="relative min-h-screen bg-black text-white selection:bg-[#6D001A] selection:text-white font-rajdhani overflow-x-clip">
       {/* 1. Background Flowing Burgundy Canvas Mist */}
       <AnimatedGradient />
 

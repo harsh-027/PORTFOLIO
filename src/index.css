@@ -57,9 +57,19 @@
   background: rgba(255, 255, 255, 0.3);
 }
 
-/* Smooth Scrolling */
-html {
-  scroll-behavior: smooth;
+/* Lenis smooth scrolling reset */
+html,
+html.lenis,
+html.lenis body {
+  scroll-behavior: auto !important;
+}
+
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
 }
 
 body {

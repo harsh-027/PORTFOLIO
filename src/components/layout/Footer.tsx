@@ -18,7 +18,7 @@ export const Footer: React.FC = () => {
       {/* Burgundy Radial Ambient Glow */}
       <div className="absolute bottom-[-50px] left-1/2 -translate-x-1/2 w-[750px] sm:w-[900px] h-[380px] bg-gradient-to-t from-[#6D001A]/35 via-[#8A0D2E]/15 to-transparent blur-[100px] pointer-events-none z-0" />
 
-      <div className="mx-auto max-w-[850px] w-full border-x border-white/10 px-4 sm:px-8 md:px-12 relative z-10 flex flex-col items-center text-center gap-5">
+      <div className="mx-auto max-w-[1000px] w-full border-x border-white/10 px-4 sm:px-8 md:px-12 relative z-10 flex flex-col items-center text-center gap-5">
         
         {/* Circular Avatar */}
         <div className="relative group my-2">
@@ -38,7 +38,7 @@ export const Footer: React.FC = () => {
             Harshit Srivastava
           </h3>
           <p className="font-rajdhani text-xs sm:text-sm text-white/60 mt-0.5">
-            Full Stack MERN Developer | AI-Powered Web Developer
+            Full Stack MERN Developer 
           </p>
         </div>
 
@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
             </span>
           </div>
 
-          {/* Glassmorphic Capsule CTA Button with Infinite Marquee */}
+          {/* Glassmorphic Capsule CTA Button with Infinite Marquee
           <div 
             onClick={scrollToContact}
             className="z-10 w-full rounded-[100px] bg-[#141414]/70 border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.85),inset_0_1px_1px_rgba(255,255,255,0.2)] backdrop-blur-2xl py-7 sm:py-9 px-6 sm:px-10 overflow-hidden cursor-pointer group hover:border-white/35 hover:bg-[#181818]/85 transition-all duration-300"
@@ -65,7 +65,7 @@ export const Footer: React.FC = () => {
                 </div>
               ))}
             </div>
-          </div>
+          </div> */}
 
         </div>
 

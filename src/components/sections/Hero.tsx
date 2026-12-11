@@ -3,77 +3,9 @@ import { motion } from 'motion/react';
 import { SectionFrame } from '../ui/SectionFrame';
 import { ArrowUpRight, Github, Linkedin, Mail, Download } from 'lucide-react';
 import harshitProfilePhoto from '../../assets/images/goodone.png';
+import resumePdf from '../../assets/Harshit_Srivastava.pdf';
 
 export const Hero: React.FC = () => {
-  const handleDownloadResume = () => {
-    const resumeText = `===================================================================
-                       HARSHIT SRIVASTAVA
-   Lucknow, India | +91 9044726301 | harshit.work009@gmail.com
-   LinkedIn: https://www.linkedin.com/in/harshit-srivastava-a9a538315
-   GitHub: https://github.com/harsh-027
-===================================================================
-
-FULL STACK MERN DEVELOPER | AI-POWERED WEB DEVELOPER
-
-SUMMARY:
-Aspiring Software Developer with hands-on experience in MERN Stack Development, 
-including MongoDB, Express.js, React.js, and Node.js. Skilled in JavaScript (ES6+), 
-REST API development, responsive web design, Git/GitHub, and building AI-integrated 
-web applications.
-
-WORK EXPERIENCE:
--------------------------------------------------------------------
-Prodigy InfoTech, Lucknow, India                   Jan 2026 – Feb 2026
-Web Development Intern
-• Developed responsive web applications using HTML5, CSS3, and JavaScript (ES6+).
-• Built dynamic applications by integrating JavaScript with REST APIs.
-• Designed responsive, user-friendly interfaces and optimized applications.
-• Completed multiple frontend projects, including landing pages & web apps.
-
-PROJECTS:
--------------------------------------------------------------------
-1. SkillFlow – AI-Powered Career Guidance & Learning Platform
-• Built an AI-powered full-stack career guidance platform using React.js, 
-  Node.js, Express.js, MongoDB, Tailwind CSS, JWT, and REST APIs.
-• Developed secure authentication, profile management, AI-powered recommendations.
-• Deployed backend on Render and frontend on Vercel.
-• Live Demo: https://skillflow-live.vercel.app | GitHub: SKILLFLOW
-
-2. CurrentX – Responsive News Platform
-• Developed a responsive news platform using HTML5, CSS3, JavaScript, and React.
-• Integrated News API to provide real-time news updates and search functionality.
-
-EDUCATION:
--------------------------------------------------------------------
-• Bachelor of Computer Application (BCA) (2023 – 2026) | GPA: 7.3
-  Goal Institute of Higher Studies Mahavidyalaya, Lucknow / University of Lucknow
-• Intermediate (12th) - 70% | High School (10th) - 85%
-  O.P.S Intermediate College, Ayodhya
-
-SKILLS:
--------------------------------------------------------------------
-• Languages: JavaScript, Java, Python, HTML5, CSS3
-• Frontend/Backend: React.js, Next.js, Tailwind CSS, Node.js, Express.js
-• Database/Tools: MongoDB, MySQL, Git, GitHub, Postman, VS Code
-• APIs/AI: REST APIs, Axios, Groq AI API, Prompt Engineering, Generative AI
-
-CERTIFICATIONS:
--------------------------------------------------------------------
-• Oracle AI Foundation Associate – Oracle (Sep 2025)
-• AI for All – TCS iON (May 2026)
-• JavaScript (Basic) – HackerRank (Jul 2025)
-`;
-    const blob = new Blob([resumeText], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'Harshit_Srivastava_Resume.txt';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
-  };
-
   return (
     <SectionFrame id="home" className="min-h-[920px] md:min-h-[952px] flex flex-col justify-center">
       <div className="relative w-full flex flex-col items-center text-center py-6 md:py-10">
@@ -166,8 +98,9 @@ CERTIFICATIONS:
           className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto z-20"
         >
           {/* Download Resume Button */}
-          <button
-            onClick={handleDownloadResume}
+          <a
+            href={resumePdf}
+            download="Harshit_Srivastava_Resume.pdf"
             className="group relative w-[240px] sm:w-auto inline-flex items-center justify-between gap-3 pl-6 pr-2 py-2.5 rounded-full bg-white text-black font-rajdhani font-semibold text-base transition-all hover:bg-white/90 active:scale-98 shadow-xl cursor-pointer"
           >
             <span className="flex items-center gap-2">
@@ -177,7 +110,7 @@ CERTIFICATIONS:
             <div className="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200">
               <ArrowUpRight size={16} />
             </div>
-          </button>
+          </a>
 
           {/* View My Work Button */}
           <a

@@ -24,5 +24,5 @@ npm run dev
 
 ## 🌐 Live Demo
 
-https://harshit-portfolio-pink.vercel.app/
+harshit-srivastava.pages.dev
 
